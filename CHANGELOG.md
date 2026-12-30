@@ -9,6 +9,15 @@ All notable changes to this collection are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the collection
 uses [Semantic Versioning](https://semver.org/).
 
+## [1.0.3] — 2026-12-30
+
+### Changed
+
+- **R1** Releases now send the same collection archive to GitHub Releases, Ansible Galaxy
+  and OpenArtifact. Each destination can finish independently.
+- **R2** Development checks verify pinned dependency archives and install them offline.
+  The dependency ranges for users in `galaxy.yml` are unchanged.
+
 ## [1.0.2] — 2026-11-06
 
 ### Changed
