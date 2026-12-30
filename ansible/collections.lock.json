@@ -1,0 +1,14 @@
+{
+  "collections": [
+    {
+      "name": "community.general",
+      "version": "13.5.2",
+      "sha256": "98d4f280eb43c2483b3d23f7707b9d2fab4c1e5c586fe354a4f8201908ea9a7b"
+    },
+    {
+      "name": "community.library_inventory_filtering_v1",
+      "version": "1.1.5",
+      "sha256": "67192761bdbd62c8119ccfdb5b526083055c9204a96f2c2d6b7354723d781483"
+    }
+  ]
+}
