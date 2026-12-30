@@ -29,7 +29,7 @@ below are generated: `make docs-index` rewrites them, and `make lint` fails whil
 - [`make/`](make/PURPOSE.md): The make bridge every repo includes, so `make <target>` works the same on the host and in the devcontainer.
 - [`meta/`](meta/PURPOSE.md): The collection's runtime metadata - the ansible-core versions it supports.
 - [`roles/`](roles/PURPOSE.md): The collection's roles, one directory each.
-- [`tools/`](tools/PURPOSE.md): The host bootstrap (dev.py), the one piece of behaviour copied into every repo.
+- [`tools/`](tools/PURPOSE.md): The host bootstrap (dev.py) and the editor's environments (editor.py), copied into every repo.
 
 <!-- dk:index:end -->
 
